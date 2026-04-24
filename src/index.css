@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+
+  --color-legal-dark: #0A0C10;
+  --color-legal-darker: #0F1117;
+  --color-legal-card: #12151C;
+  --color-legal-gold: #f59e0b; /* Amber 500 */
+  --color-legal-border: #1e293b; /* Slate 800 */
+  --color-legal-muted: #64748b; /* Slate 500 */
+}
+
+@layer base {
+  body {
+    @apply bg-legal-dark text-slate-300 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .judicial-grid-item {
+    @apply p-5 border-legal-border;
+  }
+  
+  .judicial-section-label {
+    @apply text-[10px] uppercase tracking-widest text-legal-gold font-bold mb-3;
+  }
+}
+
